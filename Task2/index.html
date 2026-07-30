@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wild Lumen — Nature &amp; Wildlife Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <h1 class="neon-title">
+      <span class="flicker">WILD</span><span class="solid">LUMEN</span>
+    </h1>
+    <p class="site-sub">a glowing look at the earth's wild things</p>
+  </header>
+
+  <nav class="filters" aria-label="Category filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+  </nav>
+
+  <main class="gallery" id="gallery">
+    <!-- Cards injected by script.js -->
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-frame">
+      <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+      <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+      <img class="lb-image" id="lbImage" src="" alt="">
+      <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">›</button>
+      <div class="lb-caption">
+        <span class="lb-title" id="lbTitle"></span>
+        <span class="lb-count" id="lbCount"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-foot">
+    <p>Use ← → to navigate · Esc to close</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
